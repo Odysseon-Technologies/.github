@@ -13,6 +13,12 @@ An independent engineering studio in Pune, India, building intelligent software,
 | **Business Automation** | Python and n8n workflows, reporting automation, CRM and API integration |
 | **Engineering Technology** | Engineering calculators, automotive software, simulation, dashboards, sensor data processing |
 
+## Projects
+
+- **[PRISM](https://github.com/Odysseon-Technologies/showcase/tree/main/prism)**: reads invoices, orders and delivery notes, checks the sums, compares the documents, and shows where every number came from. [Demo video](https://github.com/Odysseon-Technologies/showcase/blob/main/prism/docs/demo/prism-demo.mp4), [case study](https://github.com/Odysseon-Technologies/showcase/blob/main/prism/docs/CASE_STUDY.md)
+
+PRISM is our own demonstration, not client work. Every company, person and document in it is made up.
+
 ## Tech stack
 
 Python, FastAPI, Streamlit, JavaScript, TypeScript, React, Vite, PyTorch and Transformers, GitHub Actions.
