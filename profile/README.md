@@ -13,17 +13,7 @@ An independent engineering studio in Pune, India, building intelligent software,
 | **Business Automation** | Python and n8n workflows, reporting automation, CRM and API integration |
 | **Engineering Technology** | Engineering calculators, automotive software, simulation, dashboards, sensor data processing |
 
-## Selected founder projects
-
-These were built by our founders before or outside Odysseon. They are not client work delivered by the studio.
-
-- **[Axlemetry](https://github.com/Parthdhage/axlemetry)**: vehicle engineering calculators (Python, Streamlit)
-- **[EmotionLens AI](https://github.com/mustafabhagat4/emotionlens-ai)**: local-first multimodal research dashboard (FastAPI, React, TypeScript)
-- **[Cooper](https://github.com/mustafabhagat4/Cooper)**: mood-led film and series discovery (Python, JavaScript)
-
-Details, limitations and attribution are in our [showcase](https://github.com/Odysseon-Technologies/showcase).
-
-## Stack demonstrated in these projects
+## Tech stack
 
 Python, FastAPI, Streamlit, JavaScript, TypeScript, React, Vite, PyTorch and Transformers, GitHub Actions.
 
@@ -38,3 +28,4 @@ Python, FastAPI, Streamlit, JavaScript, TypeScript, React, Vite, PyTorch and Tra
 
 - [Mustafa Bhagat](https://github.com/mustafabhagat4)
 - [Parth Dhage](https://github.com/Parthdhage)
+- [Jibran Attar](https://github.com/jixbran)
