@@ -17,11 +17,13 @@ An independent engineering studio in Pune, India, building intelligent software,
 
 - **[PRISM](https://github.com/Odysseon-Technologies/showcase/tree/main/prism)**: reads invoices, orders and delivery notes, checks the sums, compares the documents, and shows where every number came from. [Demo video](https://github.com/Odysseon-Technologies/showcase/blob/main/prism/docs/demo/prism-demo.mp4), [case study](https://github.com/Odysseon-Technologies/showcase/blob/main/prism/docs/CASE_STUDY.md)
 
-PRISM is our own demonstration, not client work. Every company, person and document in it is made up.
+- **[NEXUS](https://github.com/Odysseon-Technologies/showcase/tree/main/nexus)**: an appointment booking workspace with email recovery, reminders, a cancellation waitlist, and a staff Today view. [Case study](https://github.com/Odysseon-Technologies/showcase/blob/main/nexus/docs/CASE_STUDY.md)
+
+PRISM and NEXUS are our own demonstrations, not client work. PRISM uses made-up companies, people and documents. NEXUS uses synthetic booking data in its public examples.
 
 ## Tech stack
 
-Python, FastAPI, Streamlit, JavaScript, TypeScript, React, Vite, PyTorch and Transformers, GitHub Actions.
+Python, FastAPI, Streamlit, JavaScript, TypeScript, React, Vite, PyTorch and Transformers, PostgreSQL, GitHub Actions.
 
 ## How we work
 
